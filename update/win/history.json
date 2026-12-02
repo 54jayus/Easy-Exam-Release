@@ -1,6 +1,24 @@
 {
   "releases": [
     {
+      "version": "4.0.1201",
+      "title": "Easy Exam v4.0.1201",
+      "releaseDate": "2026-12-01",
+      "notes": [
+        "通过 MCP 让 AI 客户端直接操作软件：在「设置 → AI 接入」复制安装提示词给 AI 助手即可连接，手动配置折叠收起；使用前需先打开 Easy Exam，断开后重新连接",
+        "新增单人考场、双人流动、不同校搭配，以及巡考与备用监考",
+        "高考编排模式优化：最少用房、考试区就近、自习开关、按考场确定考试顺序；编排模式说明加入四种模式的示意动画",
+        "科目设置：列表按考试日分组并标出时间重叠的科目；导入前先确认差异；防止误清数据",
+        "考试档案独立成页，改为「列表 + 详情」布局：支持元数据、回收区、按考试备份、注册表损坏后自动找回",
+        "主导航可收起，顶栏流程步骤可点击，并新增路由进度条",
+        "弱网下载更新自动断点续传，修复 macOS 误删安装包的问题，更新弹窗体验优化"
+      ],
+      "url": "https://github.com/54jayus/Easy-Exam-Release/releases/download/v4.0.1201/EasyExam-Setup-4.0.1201.exe",
+      "releasePageUrl": "https://github.com/54jayus/Easy-Exam-Release/releases/tag/v4.0.1201",
+      "sha256": "dfa4174ca5a8e7247b016a4ac75b51a7ec83d029db99b3867f7b26d1ffffeebe",
+      "size": 171892962
+    },
+    {
       "version": "3.9.1031",
       "title": "Easy Exam v3.9.1031",
       "releaseDate": "2026-10-31",
