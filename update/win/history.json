@@ -1,6 +1,25 @@
 {
   "releases": [
     {
+      "version": "4.1.1223",
+      "title": "Easy Exam v4.1.1223",
+      "releaseDate": "2026-12-23",
+      "notes": [
+        "各主要页面重新设计，结果放在最显眼的位置：工作台、科目设置、监考编排、考场编排、资料打印、校内监考表和考试档案统一为「结果占主位、设置在侧边」的布局",
+        "新增「校内监考表」页面：用当前考试的数据直接生成校内监考表、两页通知底稿和教师分组通知，底稿可预览，不依赖 Office",
+        "监考总览可直接点选或拖动换人：不能换的格子会变淡并说明原因，缺岗逐条列出，可跳到空岗",
+        "编排结果显示为座位图，可直接拖动或点选换座，换座可连续撤销，记录随考试保存",
+        "生成资料改为后台进行：可查看进度、中途停止，期间可继续其他操作",
+        "自动备份更可靠：内容没变化时不再重复备份，另外保留最近 14 天每天的最后一份；备份页按日期分组",
+        "断网后可继续使用 72 小时：从最近一次联网核对成功算起；超过后编排和打印暂停，自动保存和导出考试文件仍可用",
+        "AI 可完成的操作大幅增加：新增考试档案管理、数据备份与恢复、座位调整、监考邮件、校内监考表等工具"
+      ],
+      "url": "https://github.com/54jayus/Easy-Exam-Release/releases/download/v4.1.1223/EasyExam-Setup-4.1.1223.exe",
+      "releasePageUrl": "https://github.com/54jayus/Easy-Exam-Release/releases/tag/v4.1.1223",
+      "sha256": "7bdc4ea704216ce7a60591c5256ea0c3fec42ad1c40ecbe34f9dcdd08602f34f",
+      "size": 195628572
+    },
+    {
       "version": "4.0.1201",
       "title": "Easy Exam v4.0.1201",
       "releaseDate": "2026-12-01",
@@ -160,19 +179,6 @@
       "releasePageUrl": "https://github.com/54jayus/Easy-Exam-Release/releases/tag/v3.2.0316",
       "sha256": "936655f3bc3a8dcc031f58906a2eef95226f6d2ca47eef41002d24ce49192ea3",
       "size": 201735276
-    },
-    {
-      "version": "3.1.0301",
-      "title": "Easy Exam v3.1.0301",
-      "releaseDate": "2026-03-01",
-      "notes": [
-        "优化帮助中心全文搜索功能",
-        "更新使用说明书"
-      ],
-      "url": "https://github.com/54jayus/Easy-Exam-Release/releases/download/v3.1.0301/EasyExam-Setup-3.1.0301.exe",
-      "releasePageUrl": "https://github.com/54jayus/Easy-Exam-Release/releases/tag/v3.1.0301",
-      "sha256": "4f014f5bb6a5ebe5f9b7f435236f07f3a6b326da57ea1df1fc4ad4e695a56f55",
-      "size": 202445517
     }
   ]
 }
